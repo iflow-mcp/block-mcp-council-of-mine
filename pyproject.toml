@@ -1,5 +1,5 @@
 [project]
-name = "mcp-council-of-mine"
+name = "iflow-mcp_block-mcp-council-of-mine"
 version = "0.1.2"
 description = "MCP server with 9 council members voting system"
 requires-python = ">=3.10"
